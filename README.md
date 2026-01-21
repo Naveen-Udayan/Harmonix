@@ -46,7 +46,7 @@ This app allows users to identify music playing nearby and discover similar trac
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/live-music-recognition.git
+   git clone https://github.com/Naveen-Udayan/live-music-recognition.git
    cd live-music-recognition
    ```
 
@@ -100,3 +100,4 @@ This project is licensed under the MIT License.
 ---
 
 Enjoy recognizing music effortlessly and exploring similar tracks!
+
